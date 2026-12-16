@@ -1,6 +1,14 @@
-# Game design and playable systems
+# AI evaluation, open-source software and game design
 
-I design games, direct the implementation and playtest each build. My favorite part is finding out whether a player can figure out a rule by watching the world react.
+I work with **micro1** as an AI training expert. I also joined **Alignerr**, where I qualified to evaluate how well an AI coding assistant handles real software tasks.
+
+## How I test an AI-assisted fix
+
+A date picker was listing years in the wrong order. I reproduced it in the single-date and date-range calendars, on narrow and wide screens. I used AI to trace the sorting logic, reviewed the patch and ran the same regression tests before and after. They failed on the original code and passed with the local fix.
+
+I use the same approach when I build games. I decide how a mechanic should feel, direct the coding work and play through the result. In one of the projects below, I replayed a route twice to check that a gate closed only when the patrol spotted the player.
+
+**Remote freelance work · $40/hour** · Python tools, API integrations, workflow repairs and debugging.
 
 ## [SLAGLINE Foundry 06 · The Empty Clamp](https://github.com/Beterbeterpumpkineater/slagline-foundry)
 
